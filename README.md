@@ -28,7 +28,7 @@ A beginner-friendly Python project where players try to guess a randomly generat
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/25f2008376/Number-Guessing-Game.git
    ```
 
 2. Open the project folder:
